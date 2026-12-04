@@ -74,7 +74,8 @@ Make sure the input files are available at the paths expected by the program.
 
 ## Author
 Student Name: Rishika Renu S B
-USM: 4BD23CS170
+
+USN 4BD23CS170
 
 Department: Computer Science and Engineering
 
