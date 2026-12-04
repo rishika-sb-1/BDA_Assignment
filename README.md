@@ -73,11 +73,9 @@ Make sure the input files are available at the paths expected by the program.
 - Hadoop, HDFS, Hive, Pig and Spark concepts
 
 ## Author
-Student Name: YOUR NAME
+Student Name: Rishika Renu S B
+USM: 4BD23CS170
 
 Department: Computer Science and Engineering
 
 Course: Big Data Analytics
-
-## Note
-Some programs demonstrate Big Data technology concepts through Python simulations. Actual technology usage is identified separately in the corresponding program documentation.
